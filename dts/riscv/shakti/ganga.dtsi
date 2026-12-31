@@ -60,6 +60,15 @@
 			status = "disabled";
 		};
 
+		i2c0: i2c@40000 {
+			compatible = "shakti,i2c";
+			reg = <0x40000 0x100>;
+			#address-cells = <1>;
+			#size-cells = <0>;
+			clock-frequency = <100000>;
+			status = "disabled";
+		};
+
 		clint: clint@2000000 {
 			compatible = "sifive,clint0";
 			reg = <0x2000000 0x10000>;
